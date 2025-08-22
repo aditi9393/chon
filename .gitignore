@@ -1,0 +1,16 @@
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+
+
+bot.py
+rok.py
+sim.py
+som.py
+aa
